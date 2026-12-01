@@ -684,7 +684,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1729715714260024517}
-  - component: {fileID: 789363482811593173}
   m_Layer: 0
   m_Name: Room_House
   m_TagString: Untagged
@@ -717,22 +716,6 @@ Transform:
   - {fileID: 313193390956036208}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &789363482811593173
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6356995973271293554}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: df6ffb0cc2ae61c4fb8a6f87ea081b1b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Hiraya.Interior
-  buildingName: Building_House_1
-  spawnPoint: {fileID: 313193390956036208}
-  exit: {fileID: 4226182655650300224}
-  floorSize: {x: 16, y: 11}
 --- !u!1 &6832922838701799534
 GameObject:
   m_ObjectHideFlags: 0

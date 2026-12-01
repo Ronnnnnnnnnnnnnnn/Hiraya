@@ -106,7 +106,6 @@ GameObject:
   m_Component:
   - component: {fileID: 3698387449238296396}
   - component: {fileID: 1118633750254289213}
-  - component: {fileID: 4336879979467143011}
   m_Layer: 0
   m_Name: Item_Bed
   m_TagString: Untagged
@@ -151,38 +150,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 2.5500002, y: 1.6, z: 1.7878559}
   m_Center: {x: 0, y: 0.8, z: 0}
---- !u!114 &4336879979467143011
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9166863092241588413}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cf8c204baa36be34986e9230fe4d82ea, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Hiraya.WordTarget
-  word: kama
-  place: tahanan
-  sound: {fileID: 8300000, guid: 27f9ee2766669444aba8d77167225175, type: 3}
-  picture: {fileID: 21300000, guid: 826d13db4cd013442a33f3f6e50dedde, type: 3}
-  category: kagamitan
-  categoryEnglish: furniture
-  spellingStep: 1
-  hint: Tinutulugan
-  hintEnglish: You sleep on it
-  wrongAnswers:
-  - word: hapag
-    category: kagamitan
-    categoryEnglish: furniture
-    picture: {fileID: 21300000, guid: 8441bd0b9fce54344918917adf095aac, type: 3}
-  - word: telebisyon
-    category: kasangkapan
-    categoryEnglish: appliance
-    picture: {fileID: 21300000, guid: 605b3dfd9a57a5d4f938c868ba911b7a, type: 3}
-  interactDistance: 1.1
-  area: {fileID: 1118633750254289213}
 --- !u!1001 &4079288292932836920
 PrefabInstance:
   m_ObjectHideFlags: 0

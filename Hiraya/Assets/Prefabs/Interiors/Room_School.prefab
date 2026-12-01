@@ -908,7 +908,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2438884034663907472}
-  - component: {fileID: 1082060497194954197}
   m_Layer: 0
   m_Name: Room_School
   m_TagString: Untagged
@@ -941,19 +940,3 @@ Transform:
   - {fileID: 6190681325230832700}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1082060497194954197
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8826066011451883209}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: df6ffb0cc2ae61c4fb8a6f87ea081b1b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Hiraya.Interior
-  buildingName: Building_School
-  spawnPoint: {fileID: 6190681325230832700}
-  exit: {fileID: 4951452875035534954}
-  floorSize: {x: 16, y: 11}

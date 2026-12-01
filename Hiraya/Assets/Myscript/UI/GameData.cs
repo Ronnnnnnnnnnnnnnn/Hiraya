@@ -16,6 +16,14 @@ public static class GameData
 
     public static bool IsOlder => Age >= 6;
 
+    public static bool IsFound(string word) => PlayerPrefs.GetInt("found_" + word.ToLower(), 0) == 1;
+
+    public static void MarkFound(string word)
+    {
+        PlayerPrefs.SetInt("found_" + word.ToLower(), 1);
+        PlayerPrefs.Save();
+    }
+
     public static bool IsFilipino
     {
         get => PlayerPrefs.GetInt("my_language", 0) == 1;

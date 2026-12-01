@@ -10,7 +10,6 @@ GameObject:
   m_Component:
   - component: {fileID: 3568891672669786435}
   - component: {fileID: 4318083643926480412}
-  - component: {fileID: 2424568894574628590}
   m_Layer: 0
   m_Name: Item_Bottle
   m_TagString: Untagged
@@ -55,38 +54,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.6, y: 0.9999999, z: 0.6}
   m_Center: {x: 0, y: 0.49999994, z: 0}
---- !u!114 &2424568894574628590
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9092871746590039916}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cf8c204baa36be34986e9230fe4d82ea, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Hiraya.WordTarget
-  word: bote
-  place: paaralan
-  sound: {fileID: 8300000, guid: d133f58fa8affad4b89b60ac28ceba58, type: 3}
-  picture: {fileID: 21300000, guid: a485e009d96333847b3093492afcd83b, type: 3}
-  category: gamit
-  categoryEnglish: thing
-  spellingStep: 1
-  hint: Lalagyan ng tubig
-  hintEnglish: It holds water
-  wrongAnswers:
-  - word: upuan
-    category: kagamitan
-    categoryEnglish: furniture
-    picture: {fileID: 21300000, guid: 4a5d3b6b58d1645419ec254fc7d130cd, type: 3}
-  - word: hapag-sulatan
-    category: gamit sa paaralan
-    categoryEnglish: school thing
-    picture: {fileID: 21300000, guid: adb8f2664bd80964c8063a50ec5fa988, type: 3}
-  interactDistance: 1.1
-  area: {fileID: 4318083643926480412}
 --- !u!1001 &9108392914943087105
 PrefabInstance:
   m_ObjectHideFlags: 0

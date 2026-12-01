@@ -10,7 +10,6 @@ GameObject:
   m_Component:
   - component: {fileID: 9214104787510839460}
   - component: {fileID: 171292021491781825}
-  - component: {fileID: 1919647189597750634}
   m_Layer: 0
   m_Name: Item_Table
   m_TagString: Untagged
@@ -55,38 +54,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.785, y: 1.1204056, z: 1.2565571}
   m_Center: {x: 0, y: 0.5602028, z: 0}
---- !u!114 &1919647189597750634
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2222602763329389152}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cf8c204baa36be34986e9230fe4d82ea, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Hiraya.WordTarget
-  word: hapag
-  place: tahanan
-  sound: {fileID: 8300000, guid: 3fd7c9eba13ae7e4c9674740ded5bedc, type: 3}
-  picture: {fileID: 21300000, guid: 8441bd0b9fce54344918917adf095aac, type: 3}
-  category: kagamitan
-  categoryEnglish: furniture
-  spellingStep: 1
-  hint: Kainan ng pamilya
-  hintEnglish: The family eats on it
-  wrongAnswers:
-  - word: telebisyon
-    category: kasangkapan
-    categoryEnglish: appliance
-    picture: {fileID: 21300000, guid: 605b3dfd9a57a5d4f938c868ba911b7a, type: 3}
-  - word: aparador
-    category: kagamitan
-    categoryEnglish: furniture
-    picture: {fileID: 21300000, guid: 1ee77b56cd689594695308c22c8c83c2, type: 3}
-  interactDistance: 1.1
-  area: {fileID: 171292021491781825}
 --- !u!1 &3286971134081602293
 GameObject:
   m_ObjectHideFlags: 0

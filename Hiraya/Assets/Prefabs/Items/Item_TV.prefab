@@ -10,7 +10,6 @@ GameObject:
   m_Component:
   - component: {fileID: 8329079548084984658}
   - component: {fileID: 1772199027291606028}
-  - component: {fileID: 8105463388400789591}
   m_Layer: 0
   m_Name: Item_TV
   m_TagString: Untagged
@@ -55,38 +54,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.8699999, y: 1.5292716, z: 0.6}
   m_Center: {x: 0, y: 0.7646358, z: 0}
---- !u!114 &8105463388400789591
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 735621568978822602}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cf8c204baa36be34986e9230fe4d82ea, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Hiraya.WordTarget
-  word: telebisyon
-  place: tahanan
-  sound: {fileID: 8300000, guid: e7a0f737e65b13b4289c6cc2968fa679, type: 3}
-  picture: {fileID: 21300000, guid: 605b3dfd9a57a5d4f938c868ba911b7a, type: 3}
-  category: kasangkapan
-  categoryEnglish: appliance
-  spellingStep: 1
-  hint: Pinapanood
-  hintEnglish: You watch it
-  wrongAnswers:
-  - word: aparador
-    category: kagamitan
-    categoryEnglish: furniture
-    picture: {fileID: 21300000, guid: 1ee77b56cd689594695308c22c8c83c2, type: 3}
-  - word: kama
-    category: kagamitan
-    categoryEnglish: furniture
-    picture: {fileID: 21300000, guid: 826d13db4cd013442a33f3f6e50dedde, type: 3}
-  interactDistance: 1.1
-  area: {fileID: 1772199027291606028}
 --- !u!1 &5600863189265994936
 GameObject:
   m_ObjectHideFlags: 0

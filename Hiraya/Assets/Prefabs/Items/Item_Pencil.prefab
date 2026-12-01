@@ -10,7 +10,6 @@ GameObject:
   m_Component:
   - component: {fileID: 8145051989751257152}
   - component: {fileID: 2962393220470839475}
-  - component: {fileID: 9101165672684418596}
   m_Layer: 0
   m_Name: Item_Pencil
   m_TagString: Untagged
@@ -55,38 +54,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.1900003, y: 0.6, z: 1.1150863}
   m_Center: {x: 0, y: 0.3, z: 0}
---- !u!114 &9101165672684418596
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2840090145845931831}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cf8c204baa36be34986e9230fe4d82ea, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Hiraya.WordTarget
-  word: lapis
-  place: paaralan
-  sound: {fileID: 8300000, guid: aa822acaa6859e146bd91ef8deb7d927, type: 3}
-  picture: {fileID: 21300000, guid: 2d7a688b5de620447a3806da2cf056a0, type: 3}
-  category: gamit sa paaralan
-  categoryEnglish: school thing
-  spellingStep: 1
-  hint: Panulat
-  hintEnglish: You write with it
-  wrongAnswers:
-  - word: bote
-    category: gamit
-    categoryEnglish: thing
-    picture: {fileID: 21300000, guid: a485e009d96333847b3093492afcd83b, type: 3}
-  - word: upuan
-    category: kagamitan
-    categoryEnglish: furniture
-    picture: {fileID: 21300000, guid: 4a5d3b6b58d1645419ec254fc7d130cd, type: 3}
-  interactDistance: 1.1
-  area: {fileID: 2962393220470839475}
 --- !u!1 &5415360849024734234
 GameObject:
   m_ObjectHideFlags: 0

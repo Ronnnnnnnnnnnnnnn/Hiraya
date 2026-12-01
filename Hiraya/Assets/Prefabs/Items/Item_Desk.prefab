@@ -10,7 +10,6 @@ GameObject:
   m_Component:
   - component: {fileID: 5024594554320297051}
   - component: {fileID: 5960826107512791170}
-  - component: {fileID: 4653752324294595096}
   m_Layer: 0
   m_Name: Item_Desk
   m_TagString: Untagged
@@ -55,38 +54,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.1302367, y: 1.0670528, z: 1.2}
   m_Center: {x: 0, y: 0.5335264, z: 0}
---- !u!114 &4653752324294595096
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1035335967217857586}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cf8c204baa36be34986e9230fe4d82ea, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Hiraya.WordTarget
-  word: hapag-sulatan
-  place: paaralan
-  sound: {fileID: 8300000, guid: f2c6ad9419e596840868659f5336c06a, type: 3}
-  picture: {fileID: 21300000, guid: adb8f2664bd80964c8063a50ec5fa988, type: 3}
-  category: gamit sa paaralan
-  categoryEnglish: school thing
-  spellingStep: 1
-  hint: Sinusulatan ng mag-aaral
-  hintEnglish: You write on it at school
-  wrongAnswers:
-  - word: pisara
-    category: gamit sa paaralan
-    categoryEnglish: school thing
-    picture: {fileID: 21300000, guid: 4bf3b12a7d7e7af45bbd18cc6501535e, type: 3}
-  - word: tisa
-    category: gamit sa paaralan
-    categoryEnglish: school thing
-    picture: {fileID: 21300000, guid: bafc68d871eb7924591d03d4ba9cede4, type: 3}
-  interactDistance: 1.1
-  area: {fileID: 5960826107512791170}
 --- !u!1001 &6677912180723989017
 PrefabInstance:
   m_ObjectHideFlags: 0

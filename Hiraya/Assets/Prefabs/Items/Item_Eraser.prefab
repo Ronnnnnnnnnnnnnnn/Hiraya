@@ -10,7 +10,6 @@ GameObject:
   m_Component:
   - component: {fileID: 8998591728803138033}
   - component: {fileID: 334722237179868111}
-  - component: {fileID: 1931332394578010621}
   m_Layer: 0
   m_Name: Item_Eraser
   m_TagString: Untagged
@@ -55,38 +54,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.75611615, y: 0.6, z: 0.6}
   m_Center: {x: 0, y: 0.3, z: 0}
---- !u!114 &1931332394578010621
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4512911176982590598}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cf8c204baa36be34986e9230fe4d82ea, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Hiraya.WordTarget
-  word: pambura
-  place: paaralan
-  sound: {fileID: 8300000, guid: 9bc3d4cad2a6a454db0edd55dca53485, type: 3}
-  picture: {fileID: 21300000, guid: 14e507144d6935444bc5df799943588d, type: 3}
-  category: gamit sa paaralan
-  categoryEnglish: school thing
-  spellingStep: 1
-  hint: Pambura ng sulat
-  hintEnglish: It rubs out writing
-  wrongAnswers:
-  - word: lapis
-    category: gamit sa paaralan
-    categoryEnglish: school thing
-    picture: {fileID: 21300000, guid: 2d7a688b5de620447a3806da2cf056a0, type: 3}
-  - word: bote
-    category: gamit
-    categoryEnglish: thing
-    picture: {fileID: 21300000, guid: a485e009d96333847b3093492afcd83b, type: 3}
-  interactDistance: 1.1
-  area: {fileID: 334722237179868111}
 --- !u!1001 &2717364960728634123
 PrefabInstance:
   m_ObjectHideFlags: 0

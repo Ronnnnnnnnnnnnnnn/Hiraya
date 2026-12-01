@@ -247,7 +247,6 @@ GameObject:
   m_Component:
   - component: {fileID: 3352096202931250357}
   - component: {fileID: 8122738697454792934}
-  - component: {fileID: 6747912878980510406}
   m_Layer: 0
   m_Name: Entrance
   m_TagString: Untagged
@@ -291,18 +290,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.8, y: 3, z: 0.8}
   m_Center: {x: 0, y: 1.5, z: 0.7800001}
---- !u!114 &6747912878980510406
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6396666127999662527}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5dfbb6dde4430d2448df0a7258dd663f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Hiraya.BuildingDoor
 --- !u!1 &7170755943109423308
 GameObject:
   m_ObjectHideFlags: 0

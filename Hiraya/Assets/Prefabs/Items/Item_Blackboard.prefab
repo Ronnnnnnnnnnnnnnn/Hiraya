@@ -10,7 +10,6 @@ GameObject:
   m_Component:
   - component: {fileID: 8515121771317115020}
   - component: {fileID: 7056386220969175137}
-  - component: {fileID: 1875360858388335703}
   m_Layer: 0
   m_Name: Item_Blackboard
   m_TagString: Untagged
@@ -55,38 +54,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 2.7200003, y: 1.6, z: 0.6}
   m_Center: {x: 0, y: 0.8, z: 0}
---- !u!114 &1875360858388335703
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1366744644592045858}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cf8c204baa36be34986e9230fe4d82ea, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Hiraya.WordTarget
-  word: pisara
-  place: paaralan
-  sound: {fileID: 8300000, guid: e21ad445c09f0c248bf247b551113244, type: 3}
-  picture: {fileID: 21300000, guid: 4bf3b12a7d7e7af45bbd18cc6501535e, type: 3}
-  category: gamit sa paaralan
-  categoryEnglish: school thing
-  spellingStep: 1
-  hint: Sinusulatan ng guro
-  hintEnglish: The teacher writes on it
-  wrongAnswers:
-  - word: tisa
-    category: gamit sa paaralan
-    categoryEnglish: school thing
-    picture: {fileID: 21300000, guid: bafc68d871eb7924591d03d4ba9cede4, type: 3}
-  - word: pambura
-    category: gamit sa paaralan
-    categoryEnglish: school thing
-    picture: {fileID: 21300000, guid: 14e507144d6935444bc5df799943588d, type: 3}
-  interactDistance: 1.1
-  area: {fileID: 7056386220969175137}
 --- !u!1 &3595661214747463306
 GameObject:
   m_ObjectHideFlags: 0

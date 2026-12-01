@@ -106,7 +106,6 @@ GameObject:
   m_Component:
   - component: {fileID: 2878876603881588330}
   - component: {fileID: 7736610347791404553}
-  - component: {fileID: 4640196117406887800}
   m_Layer: 0
   m_Name: Item_Chair
   m_TagString: Untagged
@@ -151,38 +150,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.983863, y: 1.6, z: 1.1001643}
   m_Center: {x: 0, y: 0.8, z: 0}
---- !u!114 &4640196117406887800
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5683945510639359393}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cf8c204baa36be34986e9230fe4d82ea, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Hiraya.WordTarget
-  word: upuan
-  place: paaralan
-  sound: {fileID: 8300000, guid: a3d66d9e61e70204f98674f6eb8654c3, type: 3}
-  picture: {fileID: 21300000, guid: 4a5d3b6b58d1645419ec254fc7d130cd, type: 3}
-  category: kagamitan
-  categoryEnglish: furniture
-  spellingStep: 1
-  hint: Inuupuan
-  hintEnglish: You sit on it
-  wrongAnswers:
-  - word: hapag-sulatan
-    category: gamit sa paaralan
-    categoryEnglish: school thing
-    picture: {fileID: 21300000, guid: adb8f2664bd80964c8063a50ec5fa988, type: 3}
-  - word: pisara
-    category: gamit sa paaralan
-    categoryEnglish: school thing
-    picture: {fileID: 21300000, guid: 4bf3b12a7d7e7af45bbd18cc6501535e, type: 3}
-  interactDistance: 1.1
-  area: {fileID: 7736610347791404553}
 --- !u!1001 &94614424423892474
 PrefabInstance:
   m_ObjectHideFlags: 0

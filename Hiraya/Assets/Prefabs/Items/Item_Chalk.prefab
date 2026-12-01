@@ -10,7 +10,6 @@ GameObject:
   m_Component:
   - component: {fileID: 3364843729248038893}
   - component: {fileID: 8436060615524837191}
-  - component: {fileID: 4041772064432224879}
   m_Layer: 0
   m_Name: Item_Chalk
   m_TagString: Untagged
@@ -55,38 +54,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.9518909, y: 0.9000001, z: 1.2}
   m_Center: {x: 0, y: 0.45000005, z: 0}
---- !u!114 &4041772064432224879
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7650263073883524973}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cf8c204baa36be34986e9230fe4d82ea, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Hiraya.WordTarget
-  word: tisa
-  place: paaralan
-  sound: {fileID: 8300000, guid: 9134718f06c7d2849b5e704401c604ea, type: 3}
-  picture: {fileID: 21300000, guid: bafc68d871eb7924591d03d4ba9cede4, type: 3}
-  category: gamit sa paaralan
-  categoryEnglish: school thing
-  spellingStep: 1
-  hint: Pansulat sa pisara
-  hintEnglish: You write on the blackboard with it
-  wrongAnswers:
-  - word: pambura
-    category: gamit sa paaralan
-    categoryEnglish: school thing
-    picture: {fileID: 21300000, guid: 14e507144d6935444bc5df799943588d, type: 3}
-  - word: lapis
-    category: gamit sa paaralan
-    categoryEnglish: school thing
-    picture: {fileID: 21300000, guid: 2d7a688b5de620447a3806da2cf056a0, type: 3}
-  interactDistance: 1.1
-  area: {fileID: 8436060615524837191}
 --- !u!1001 &5257756500646194158
 PrefabInstance:
   m_ObjectHideFlags: 0
